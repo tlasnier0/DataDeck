@@ -29,13 +29,13 @@ def battle() -> None:
     factory_flame = FlameFactory()
     factory_aqua = AquaFactory()
 
-    oponent_flame = factory_flame.create_base()
-    oponent_aqua = factory_aqua.create_base()
+    opponent_flame = factory_flame.create_base()
+    opponent_aqua = factory_aqua.create_base()
 
-    print(oponent_flame.describe() + "\nvs\n" + oponent_aqua.describe())
+    print(opponent_flame.describe() + "\nvs.\n" + opponent_aqua.describe())
     print("fight!")
-    print(oponent_flame.attack())
-    print(oponent_aqua.attack())
+    print(opponent_flame.attack())
+    print(opponent_aqua.attack())
 
 
 def main() -> None:
